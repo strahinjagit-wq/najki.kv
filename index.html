@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="sr-Latn" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111214">
+  <meta name="description" content="najki.kv — katalog patika, garderobe i aksesoara.">
+  <title>najki.kv — Katalog</title>
+  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('najki-theme')==='light'?'light':'dark'}catch{}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="products.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner shell">
+      <a class="nav-logo" href="#top" aria-label="najki.kv početna"><img src="assets/logo.webp" alt="najki.kv" width="664" height="400" fetchpriority="high"></a>
+      <nav aria-label="Glavna navigacija"><a class="nav-link active" href="#catalog">Katalog</a></nav>
+      <div class="nav-actions">
+        <button id="savedNav" class="icon-btn saved-nav" type="button" aria-pressed="false" title="Sačuvani proizvodi"><span class="heart-symbol" aria-hidden="true">♡</span><span class="saved-count" id="savedCount">0</span><span class="sr-only">Sačuvani proizvodi</span></button>
+        <button id="themeToggle" class="icon-btn theme-toggle" type="button" aria-label="Promeni temu" title="Promeni temu"><span class="theme-sun" aria-hidden="true">☀</span><span class="theme-moon" aria-hidden="true">☾</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="top" class="shell">
+    <section class="hero" aria-label="najki.kv katalog">
+      <div class="hero-copy">
+
+        <h1>Kupuj original. <em>Plati manje.</em></h1>
+        <p class="hero-desc">Originalni Nike proizvodi iz outlet nabavke, po cenama koje prave razliku.</p>
+        <a class="primary-btn" href="#catalog">Pogledaj katalog <span aria-hidden="true">↘</span></a>
+      </div>
+
+      <aside class="bundle-offer" aria-labelledby="bundleOfferTitle">
+        <div class="bundle-offer-heading">
+          <h2 id="bundleOfferTitle">Tech Fleece komplet</h2>
+          <strong class="bundle-offer-discount">−20%</strong>
+        </div>
+        <p>Poruči gornji i donji deo zajedno i ostvari <strong>dodatnih 20% popusta</strong> na njihovu ukupnu cenu.</p>
+      </aside>
+    </section>
+    <section id="catalog" class="catalog" aria-labelledby="catalogTitle">
+      <div class="catalog-heading">
+        <div><h2 id="catalogTitle">Svi proizvodi</h2><p id="resultText" aria-live="polite">Učitavanje kataloga…</p></div>
+        <button class="mobile-filter secondary-btn" id="filterToggle" type="button" aria-expanded="false" aria-controls="filters">Filteri <span aria-hidden="true">≡</span></button>
+      </div>
+      <div class="searchbar">
+        <label class="search-field"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Pretraži katalog</span><input type="search" id="search" placeholder="Pretraži model, brend ili šifru proizvoda" autocomplete="off"></label>
+        <label class="sort-field"><span>Sortiraj</span><select id="sort"><option value="default">Preporučeno</option><option value="az">Naziv A–Z</option><option value="za">Naziv Z–A</option></select></label>
+        <div class="catalog-view-switch" role="group" aria-label="Način prikaza kataloga">
+          <button id="viewPages" class="catalog-view-btn" type="button" aria-pressed="true" title="Prikaži proizvode po stranicama"><span class="view-pages-icon" aria-hidden="true"></span>Stranice</button>
+          <button id="viewAll" class="catalog-view-btn" type="button" aria-pressed="false" title="Prikaži sve proizvode bez stranica"><span class="view-all-icon" aria-hidden="true"></span>Sve odjednom</button>
+        </div>
+      </div>
+      <div class="catalog-layout">
+        <aside class="filters" id="filters" aria-label="Filteri">
+          <div class="filter-header"><h3>Filteri</h3><button id="resetFilters" class="text-btn" type="button">Poništi</button></div>
+          <div class="filter-group"><h4>Kategorija</h4><div id="categories" class="filter-list"></div></div>
+          <div class="filter-group"><h4>Brend</h4><label class="sr-only" for="brandFilter">Brend</label><select id="brandFilter"><option value="">Svi brendovi</option></select></div>
+          <div class="filter-group"><label class="check-row"><input id="savedFilter" type="checkbox"><span>Samo sačuvani</span></label></div>
+        </aside>
+        <div class="catalog-results">
+          <div id="productGrid" class="product-grid"></div>
+          <div id="emptyState" class="empty-state" hidden><h3>Nema rezultata</h3><p>Pokušaj sa drugim pojmom ili ukloni filtere.</p><button class="secondary-btn" id="emptyReset" type="button">Prikaži sve</button></div>
+          <nav id="pagination" class="pagination" aria-label="Stranice kataloga" hidden></nav>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="wordmark" href="#top">najki<span>.kv</span></a><p>Katalog za razgledanje · Bez kupovine na sajtu</p><a href="#top" class="text-btn">Nazad na vrh ↑</a></div></footer>
+  <dialog id="productDialog" class="product-dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-inner"><button id="dialogClose" class="icon-btn close-dialog" type="button" aria-label="Zatvori detalje">×</button><div id="dialogVisual" class="dialog-visual"></div><div class="dialog-content"><p id="dialogBrand" class="product-brand"></p><h2 id="dialogTitle"></h2><p id="dialogModel" class="dialog-model"></p><div id="dialogPrice" class="dialog-price"></div><dl class="details"><div><dt>Kategorija</dt><dd id="dialogCategory"></dd></div><div><dt>Šifra modela</dt><dd id="dialogCode"></dd></div></dl><button id="dialogSave" class="secondary-btn" type="button" aria-pressed="false">♡ Sačuvaj proizvod</button></div></div>
+  </dialog>
+  <noscript><p class="shell">Za prikaz kataloga potrebno je omogućiti JavaScript.</p></noscript>
+</body>
+</html>
