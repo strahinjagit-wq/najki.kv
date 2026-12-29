@@ -1079,5 +1079,115 @@ window.NAJKI_PRODUCTS = [
     "image": "img/trenerke/FB8002-064.png",
     "price": "9.999,00 RSD",
     "shopPrice": "12.999,00 RSD"
+  },
+  {
+    "id": "nk-420",
+    "title": "Nike Air Force Low",
+    "model": "Pegasus Pack Phantom",
+    "code": "IQ1119-011",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IQ1119-011.png",
+    "price": "11.999,00 RSD",
+    "shopPrice": "15.499,00 RSD"
+  },
+  {
+    "id": "nk-421",
+    "title": "Nike Air Force Low",
+    "model": "Patent Leather Topaz Gold Pine Green",
+    "code": "IO4489-700",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IO4489-700.png",
+    "price": "11.999,00 RSD",
+    "shopPrice": "19.499,00 RSD"
+  },
+  {
+    "id": "nk-422",
+    "title": "Nike Air Force Low",
+    "model": "QS Patent Dark Team Red",
+    "code": "IO4489-601",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IO4489-601.png",
+    "price": "11.999,00 RSD",
+    "shopPrice": "19.499,00 RSD"
+  },
+  {
+    "id": "nk-423",
+    "title": "Nike Air Force Low",
+    "model": "Patent Leather Mystic Navy Grape Ice",
+    "code": "IO4489-400",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IO4489-400.png",
+    "price": "11.999,00 RSD",
+    "shopPrice": "19.499,00 RSD"
+  },
+  {
+    "id": "nk-424",
+    "title": "Nike Air Force Low",
+    "model": "Ja Morant Let Me Be Ja",
+    "code": "IQ2713-700",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IQ2713-700.png",
+    "price": "12.999,00 RSD",
+    "shopPrice": "19.499,00 RSD"
+  },
+  {
+    "id": "nk-425",
+    "title": "Nike Vomero 18 GTX",
+    "model": "Seaweed Light Liquid Lime (Women's)",
+    "code": "HQ7002-300",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HQ7002-300.png",
+    "price": "13.999,00 RSD",
+    "shopPrice": "23.499,00 RSD"
+  },
+  {
+    "id": "nk-426",
+    "title": "Nike Vomero 18 GTX",
+    "model": "Black Anthracite",
+    "code": "HQ7001-001",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HQ7001-001.png",
+    "price": "13.999,00 RSD",
+    "shopPrice": "23.499,00 RSD"
+  },
+  {
+    "id": "nk-427",
+    "title": "Nike Vomero 18 GTX",
+    "model": "Seaweed",
+    "code": "HQ7001-300",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HQ7001-300.png",
+    "price": "13.999,00 RSD",
+    "shopPrice": "23.499,00 RSD"
+  },
+  {
+    "id": "nk-428",
+    "title": "Nike Vomero 18 GTX",
+    "model": "Pure Platinum Light Pumice",
+    "code": "HQ7001-003",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HQ7001-003.png",
+    "price": "13.999,00 RSD",
+    "shopPrice": "23.499,00 RSD"
+  },
+  {
+    "id": "nk-429",
+    "title": "Nike Vomero 18 GTX",
+    "model": "Black White Metallic Silver",
+    "code": "HQ7001-002",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HQ7001-002.png",
+    "price": "13.999,00 RSD",
+    "shopPrice": "23.499,00 RSD"
   }
 ];
