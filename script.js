@@ -1,10 +1,36 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const products = Array.isArray(window.NAJKI_PRODUCTS) ? window.NAJKI_PRODUCTS : [];
+  // Sačuvaj postojeće ID-jeve zbog omiljenih, a za nove artikle napravi stabilan ID ako nije upisan.
+  const rawProducts=Array.isArray(window.NAJKI_PRODUCTS)?window.NAJKI_PRODUCTS:[];
+  const reservedIds=new Set(rawProducts.filter(p=>p.id!=null&&String(p.id).trim()).map(p=>String(p.id)));
+  const assignedIds=new Set();
+  function autoId(p){
+    const key=[p.category,p.code,p.image,p.title,p.model].map(v=>String(v??'')).join('|');
+    let hash=2166136261;
+    for(let i=0;i<key.length;i++){hash^=key.charCodeAt(i);hash=Math.imul(hash,16777619);}
+    const base='nk-auto-'+(hash>>>0).toString(36);
+    let id=base,n=2;
+    while(reservedIds.has(id)||assignedIds.has(id))id=base+'-'+n++;
+    return id;
+  }
+  function shoeType(p){
+    if(String(p.category??'').trim().toLowerCase()!=='patike')return '';
+    const explicit=String(p.shoeType??'').trim().toLowerCase();
+    if(explicit==='running')return 'Running';
+    if(explicit==='lifestyle')return 'Lifestyle';
+    return /\bvomero\s*18\s*gtx\b/i.test(String(p.title??'')+' '+String(p.model??''))?'Running':'Lifestyle';
+  }
+  // Novi artikli se dodaju na kraj products.js, pa se u katalogu prikazuju obrnutim redosledom.
+  const products=rawProducts.map(p=>{
+    const existing=p.id==null?'':String(p.id).trim();
+    const id=existing&&!assignedIds.has(existing)?existing:autoId(p);
+    assignedIds.add(id);
+    return {...p,id,shoeType:shoeType(p)};
+  }).reverse();
   const collator = new Intl.Collator('sr-Latn', {sensitivity:'base', numeric:true});
   const normalize = value => String(value || '').toLocaleLowerCase('sr-Latn').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'dj');
-  const searchTerms = products.map(p => ({p, text:normalize([p.title,p.model,p.code,p.brand,p.category].join(' '))}));
+  const searchTerms = products.map(p => ({p, text:normalize([p.title,p.model,p.code,p.brand,p.category,p.shoeType].join(' '))}));
   const counts = new Map();
   products.forEach(p => counts.set(p.category,(counts.get(p.category)||0)+1));
   const categoryOrder = ['Patike','Papuče','Majice','Duksevi','Trenerke','Kompleti','Jakne','Prsluci','Šorcevi','Farmerice','Aksesoari'];
@@ -13,7 +39,7 @@
   try { const stored = JSON.parse(localStorage.getItem('najki-saved') || '[]'); if(Array.isArray(stored)) saved=new Set(stored.filter(id=>products.some(p=>p.id===id))); } catch {}
   let catalogView = 'pages';
   try { if(localStorage.getItem('najki-catalog-view')==='all') catalogView='all'; } catch {}
-  const state = {category:'',brand:'',search:'',sort:'default',savedOnly:false,page:1,view:catalogView};
+  const state = {category:'',brand:'',shoeType:'',search:'',sort:'default',savedOnly:false,page:1,view:catalogView};
   const pageSize = 18;
   let currentProduct = null, opener = null;
   function node(tag,cls,value){
@@ -98,21 +124,21 @@
     const bottom=node('div','card-bottom');
     if(p.price)bottom.append(priceDisplay(p));
     const detail=node('button','detail-btn'); detail.type='button'; detail.append(document.createTextNode('Detalji '),node('span','','↗')); detail.setAttribute('aria-label','Detalji: '+p.title); detail.addEventListener('click',()=>openDialog(p,detail)); bottom.append(detail);
-    copy.append(node('p','product-brand',p.brand),title,code,bottom); article.append(imageButton,save,copy); return article;
+    copy.append(node('p','product-brand',p.shoeType?p.brand+' · '+p.shoeType:p.brand),title,code,bottom); article.append(imageButton,save,copy); return article;
   }
   function renderCategories(){
     const list=$('categories');
     list.replaceChildren();
     [['','Sve',products.length],...categories.map(c=>[c,c,counts.get(c)])].forEach(([value,label,count])=>{
       const b=node('button','filter-option'+(state.category===value?' active':'')); b.type='button'; b.dataset.category=value; b.setAttribute('aria-pressed',String(state.category===value)); b.append(node('span','',label),node('span','',count));
-      b.addEventListener('click',()=>{state.category=value; state.page=1; render(); if(matchMedia('(max-width:730px)').matches) setFilters(false)}); list.append(b);
+      b.addEventListener('click',()=>{if(state.category!==value){state.shoeType='';$('shoeTypeFilter').value=''}state.category=value;state.page=1;render();if(value!=='Patike'&&matchMedia('(max-width:730px)').matches)setFilters(false)}); list.append(b);
     });
   }
   function setFilters(open){$('filters').classList.toggle('open',open);$('filterToggle').setAttribute('aria-expanded',String(open));}
   function refreshCategoryState(){document.querySelectorAll('.filter-option').forEach(b=>{const active=b.dataset.category===state.category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});}
   function getFiltered(){
     const terms=normalize(state.search).trim().split(/\s+/).filter(Boolean);
-    let rows=searchTerms.filter(({p,text})=>(!state.category||p.category===state.category)&&(!state.brand||p.brand===state.brand)&&(!state.savedOnly||saved.has(p.id))&&terms.every(t=>text.includes(t))).map(x=>x.p);
+    let rows=searchTerms.filter(({p,text})=>(!state.category||p.category===state.category)&&(!state.brand||p.brand===state.brand)&&(!state.shoeType||state.category!=='Patike'||p.shoeType===state.shoeType)&&(!state.savedOnly||saved.has(p.id))&&terms.every(t=>text.includes(t))).map(x=>x.p);
     if(state.sort==='az'||state.sort==='za')rows.sort((a,b)=>collator.compare(a.title,b.title)*(state.sort==='az'?1:-1));
     return rows;
   }
@@ -150,15 +176,17 @@
     $('catalogTitle').textContent=state.savedOnly?'Sačuvani proizvodi':state.category||'Svi proizvodi';
     const totalText=rows.length+' proizvoda';
     $('resultText').textContent=showAll||!rows.length?totalText:totalText+' · '+(start+1)+'–'+Math.min(start+pageSize,rows.length);
+    $('shoeTypeFilterGroup').hidden=state.category!=='Patike';
+    $('shoeTypeFilter').value=state.shoeType;
     refreshCategoryState();updateSaved();updateViewButtons();pagination(total);
   }
   function reset(){
-    Object.assign(state,{category:'',brand:'',search:'',sort:'default',savedOnly:false,page:1});
-    $('search').value='';$('brandFilter').value='';$('sort').value='default';setFilters(false);render();
+    Object.assign(state,{category:'',brand:'',shoeType:'',search:'',sort:'default',savedOnly:false,page:1});
+    $('search').value='';$('brandFilter').value='';$('shoeTypeFilter').value='';$('sort').value='default';setFilters(false);render();
   }
   function openDialog(p,trigger){
     currentProduct=p;opener=trigger; $('dialogVisual').replaceChildren(visual(p,false));
-    $('dialogBrand').textContent=p.brand;$('dialogTitle').textContent=p.title;$('dialogModel').textContent=p.model&&p.model!==p.title?p.model:'';$('dialogModel').hidden=!$('dialogModel').textContent;
+    $('dialogBrand').textContent=p.shoeType?p.brand+' · '+p.shoeType:p.brand;$('dialogTitle').textContent=p.title;$('dialogModel').textContent=p.model&&p.model!==p.title?p.model:'';$('dialogModel').hidden=!$('dialogModel').textContent;
     $('dialogPrice').replaceChildren(priceDisplay(p));$('dialogPrice').hidden=!p.price;$('dialogCategory').textContent=p.category;$('dialogCode').textContent=p.code||'—';updateDialogSave();
     $('productDialog').showModal();document.body.classList.add('dialog-open');$('dialogClose').focus();
   }
@@ -170,11 +198,12 @@
   [...new Set(products.map(p=>p.brand))].sort(collator.compare).forEach(brand=>{const o=node('option','',brand);o.value=brand;$('brandFilter').append(o)});
   $('search').addEventListener('input',e=>{state.search=e.target.value;state.page=1;render()});
   $('brandFilter').addEventListener('change',e=>{state.brand=e.target.value;state.page=1;render()});
+  $('shoeTypeFilter').addEventListener('change',e=>{state.shoeType=e.target.value;state.page=1;render();if(matchMedia('(max-width:730px)').matches)setFilters(false)});
   $('sort').addEventListener('change',e=>{state.sort=e.target.value;state.page=1;render()});
   $('viewPages').addEventListener('click',()=>setView('pages'));
   $('viewAll').addEventListener('click',()=>setView('all'));
   $('savedFilter').addEventListener('change',e=>{state.savedOnly=e.target.checked;state.page=1;render()});
-  $('savedNav').addEventListener('click',()=>{state.savedOnly=!state.savedOnly;state.page=1;if(state.savedOnly){state.category='';state.brand='';state.search='';$('search').value='';$('brandFilter').value=''}render();$('catalog').scrollIntoView()});
+  $('savedNav').addEventListener('click',()=>{state.savedOnly=!state.savedOnly;state.page=1;if(state.savedOnly){state.category='';state.brand='';state.shoeType='';state.search='';$('search').value='';$('brandFilter').value='';$('shoeTypeFilter').value=''}render();$('catalog').scrollIntoView()});
   $('resetFilters').addEventListener('click',reset);$('emptyReset').addEventListener('click',reset);
   $('filterToggle').addEventListener('click',()=>setFilters($('filterToggle').getAttribute('aria-expanded')!=='true'));
   let themeBusy=false;

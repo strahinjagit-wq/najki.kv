@@ -8,7 +8,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IV5756-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-002",
@@ -19,7 +20,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IX0385-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-003",
@@ -30,7 +32,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IR1999-065.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-004",
@@ -41,7 +44,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IQ8601-001.png",
     "price": "15.999,00 RSD",
-    "shopPrice": "28.499,00 RSD"
+    "shopPrice": "28.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-005",
@@ -52,7 +56,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IQ7634-001.png",
     "price": "15.999,00 RSD",
-    "shopPrice": "28.499,00 RSD"
+    "shopPrice": "28.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-006",
@@ -63,7 +68,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IQ7634-002.png",
     "price": "15.999,00 RSD",
-    "shopPrice": "28.499,00 RSD"
+    "shopPrice": "28.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-070",
@@ -118,7 +124,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/604133-610.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-168",
@@ -129,7 +136,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/HF0552-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-185",
@@ -184,7 +192,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DH0155-600.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-203",
@@ -195,7 +204,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IQ0170-400.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-204",
@@ -206,7 +216,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/AJ2029-100.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-205",
@@ -217,7 +228,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/AJ2029-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-218",
@@ -228,7 +240,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/HV8066-002.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-221",
@@ -261,7 +274,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DZ3670-006.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-230",
@@ -316,7 +330,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DX0755-600.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-235",
@@ -327,7 +342,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IQ0287-010.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-236",
@@ -338,7 +354,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DM0032-041.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-237",
@@ -349,7 +366,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DM0032-036.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-296",
@@ -458,7 +476,8 @@ window.NAJKI_PRODUCTS = [
     "brand": "Nike",
     "category": "Patike",
     "image": "img/patike/IM2511-100.png",
-    "price": "36 €"
+    "price": "36 €",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-339",
@@ -468,7 +487,8 @@ window.NAJKI_PRODUCTS = [
     "brand": "Nike",
     "category": "Patike",
     "image": "img/patike/CN8490-003.png",
-    "price": "36 €"
+    "price": "36 €",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-340",
@@ -478,7 +498,8 @@ window.NAJKI_PRODUCTS = [
     "brand": "Nike",
     "category": "Patike",
     "image": "img/patike/CT1685-100.png",
-    "price": "36 €"
+    "price": "36 €",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-341",
@@ -488,7 +509,8 @@ window.NAJKI_PRODUCTS = [
     "brand": "Nike",
     "category": "Patike",
     "image": "img/patike/CZ7918-600.png",
-    "price": "36 €"
+    "price": "36 €",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-342",
@@ -498,7 +520,8 @@ window.NAJKI_PRODUCTS = [
     "brand": "Nike",
     "category": "Patike",
     "image": "img/patike/CZ5594-100.png",
-    "price": "36 €"
+    "price": "36 €",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-343",
@@ -508,7 +531,8 @@ window.NAJKI_PRODUCTS = [
     "brand": "Nike",
     "category": "Patike",
     "image": "img/patike/CD0881-102.png",
-    "price": "36 €"
+    "price": "36 €",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-344",
@@ -518,7 +542,8 @@ window.NAJKI_PRODUCTS = [
     "brand": "Nike",
     "category": "Patike",
     "image": "img/patike/CD0881-103.png",
-    "price": "36 €"
+    "price": "36 €",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-345",
@@ -528,7 +553,8 @@ window.NAJKI_PRODUCTS = [
     "brand": "Nike",
     "category": "Patike",
     "image": "img/patike/IM5989-010.png",
-    "price": "36 €"
+    "price": "36 €",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-352",
@@ -704,7 +730,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DM0032-024.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-384",
@@ -715,7 +742,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/FV0394-300.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-385",
@@ -726,7 +754,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/604133-050.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-386",
@@ -737,7 +766,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/852630-021.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-387",
@@ -748,7 +778,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IB2253-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-388",
@@ -759,7 +790,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DZ4509-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-389",
@@ -770,7 +802,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/CV8838-400.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-390",
@@ -781,7 +814,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IM4868-010.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-391",
@@ -792,7 +826,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IB7671-700.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-392",
@@ -803,7 +838,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DM0032-016.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-393",
@@ -814,7 +850,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/604133-139.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-394",
@@ -825,7 +862,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DM2362-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-395",
@@ -836,7 +874,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/FJ4224-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-396",
@@ -847,7 +886,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/DM0032-003.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-397",
@@ -858,7 +898,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/FV6057-100.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-398",
@@ -869,7 +910,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/FZ9042-001.png",
     "price": "14.999,00 RSD",
-    "shopPrice": "24.499,00 RSD"
+    "shopPrice": "24.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-399",
@@ -1089,7 +1131,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IQ1119-011.png",
     "price": "11.999,00 RSD",
-    "shopPrice": "15.499,00 RSD"
+    "shopPrice": "15.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-421",
@@ -1100,7 +1143,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IO4489-700.png",
     "price": "11.999,00 RSD",
-    "shopPrice": "19.499,00 RSD"
+    "shopPrice": "19.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-422",
@@ -1111,7 +1155,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IO4489-601.png",
     "price": "11.999,00 RSD",
-    "shopPrice": "19.499,00 RSD"
+    "shopPrice": "19.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-423",
@@ -1122,7 +1167,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IO4489-400.png",
     "price": "11.999,00 RSD",
-    "shopPrice": "19.499,00 RSD"
+    "shopPrice": "19.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-424",
@@ -1133,7 +1179,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/IQ2713-700.png",
     "price": "12.999,00 RSD",
-    "shopPrice": "19.499,00 RSD"
+    "shopPrice": "19.499,00 RSD",
+    "shoeType": "Lifestyle"
   },
   {
     "id": "nk-425",
@@ -1144,7 +1191,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/HQ7002-300.png",
     "price": "13.999,00 RSD",
-    "shopPrice": "23.499,00 RSD"
+    "shopPrice": "23.499,00 RSD",
+    "shoeType": "Running"
   },
   {
     "id": "nk-426",
@@ -1155,7 +1203,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/HQ7001-001.png",
     "price": "13.999,00 RSD",
-    "shopPrice": "23.499,00 RSD"
+    "shopPrice": "23.499,00 RSD",
+    "shoeType": "Running"
   },
   {
     "id": "nk-427",
@@ -1166,7 +1215,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/HQ7001-300.png",
     "price": "13.999,00 RSD",
-    "shopPrice": "23.499,00 RSD"
+    "shopPrice": "23.499,00 RSD",
+    "shoeType": "Running"
   },
   {
     "id": "nk-428",
@@ -1177,7 +1227,8 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/HQ7001-003.png",
     "price": "13.999,00 RSD",
-    "shopPrice": "23.499,00 RSD"
+    "shopPrice": "23.499,00 RSD",
+    "shoeType": "Running"
   },
   {
     "id": "nk-429",
@@ -1188,6 +1239,7 @@ window.NAJKI_PRODUCTS = [
     "category": "Patike",
     "image": "img/patike/HQ7001-002.png",
     "price": "13.999,00 RSD",
-    "shopPrice": "23.499,00 RSD"
+    "shopPrice": "23.499,00 RSD",
+    "shoeType": "Running"
   }
 ];
