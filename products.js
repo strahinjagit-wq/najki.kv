@@ -1241,5 +1241,56 @@ window.NAJKI_PRODUCTS = [
     "price": "13.999,00 RSD",
     "shopPrice": "23.499,00 RSD",
     "shoeType": "Running"
+  },
+
+
+
+  {
+    "id": "nk-430",
+    "title": "Nike Vomero Premium",
+    "model": "Black Sapphire Women's",
+    "code": "HM5973-002",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HM5973-002.png",
+    "price": "16.500,00 RSD",
+    "shopPrice": "29.990,00 RSD",
+    "shoeType": "Running"
+  },
+  {
+    "id": "nk-431",
+    "title": "Nike Vomero Premium",
+    "model": "Barely Volt Men's",
+    "code": "HQ2050-300",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HQ2050-300.png",
+    "price": "16.500,00 RSD",
+    "shopPrice": "29.990,00 RSD",
+    "shoeType": "Running"
+  },
+  {
+    "id": "nk-432",
+    "title": "Nike Vomero Premium",
+    "model": "Sail Coconut Milk Unisex",
+    "code": "IQ4035-100",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IQ4035-100.png",
+    "price": "16.500,00 RSD",
+    "shopPrice": "29.990,00 RSD",
+    "shoeType": "Running"
+  },
+  {
+    "id": "nk-433",
+    "title": "Nike Vomero Premium",
+    "model": "Blue Tint Women's",
+    "code": "HM5973-400",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HM5973-400.png",
+    "price": "16.500,00 RSD",
+    "shopPrice": "29.990,00 RSD",
+    "shoeType": "Running"
   }
 ];
