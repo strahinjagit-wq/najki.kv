@@ -1292,5 +1292,91 @@ window.NAJKI_PRODUCTS = [
     "price": "16.500,00 RSD",
     "shopPrice": "29.990,00 RSD",
     "shoeType": "Running"
+  },
+
+
+  {
+    "id": "nk-434",
+    "title": "Nike Air Max 95 Premium",
+    "model": "Greedy (2026)",
+    "code": "IM2211-001",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IM2211-001.png",
+    "price": "14.999,00 RSD",
+    "shopPrice": "24.590,00 RSD",
+    "shoeType": "Lifestyle"
+  },
+  {
+    "id": "nk-435",
+    "title": "Nike Air Max 95",
+    "model": "Big Bubble Scorpion",
+    "code": "IM4691-001",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IM4691-001.png",
+    "price": "14.999,00 RSD",
+    "shopPrice": "24.590,00 RSD",
+    "shoeType": "Lifestyle"
+  },
+  {
+    "id": "nk-436",
+    "title": "Nike Air Max 95",
+    "model": "Big Bubble Black Carbon",
+    "code": "IR1474-010",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/IR1474-010.png",
+    "price": "14.999,00 RSD",
+    "shopPrice": "24.590,00 RSD",
+    "shoeType": "Lifestyle"
+  },
+  {
+    "id": "nk-437",
+    "title": "Nike Air Max 95 OG",
+    "model": "Levis Obsidian",
+    "code": "HM4743-400",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HM4743-400.png",
+    "price": "14.999,00 RSD",
+    "shopPrice": "24.590,00 RSD",
+    "shoeType": "Lifestyle"
+  },
+  {
+    "id": "nk-438",
+    "title": "Nike Air Max 95 OG",
+    "model": "Levis Black",
+    "code": "HM4743-001",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HM4743-001.png",
+    "price": "14.999,00 RSD",
+    "shopPrice": "24.590,00 RSD",
+    "shoeType": "Lifestyle"
+  },
+  {
+    "id": "nk-439",
+    "title": "Nike Air Max 95 OG",
+    "model": "Levi's Light Orewood Brown",
+    "code": "HM4743-100",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/HM4743-100.png",
+    "price": "14.999,00 RSD",
+    "shopPrice": "24.590,00 RSD",
+    "shoeType": "Lifestyle"
+  },
+  {
+    "id": "nk-440",
+    "title": "Nike Air Max 95 Essential",
+    "model": "White Grey Fog",
+    "code": "CT1268-100",
+    "brand": "Nike",
+    "category": "Patike",
+    "image": "img/patike/CT1268-100.png",
+    "price": "14.999,00 RSD",
+    "shopPrice": "24.590,00 RSD",
+    "shoeType": "Lifestyle"
   }
 ];
